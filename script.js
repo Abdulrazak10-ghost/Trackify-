@@ -64,10 +64,10 @@ function renderTracking() {
   document.getElementById("progress-value").textContent = `${Math.round(progress * 100)}%`;
 
   const details = {
-    shipped: ["✈", "Order shipped", "The sample shipment journey has started."],
-    transit: ["📦", "Shipped – dispatch on its way", "The sample dispatch is travelling toward its destination."],
-    delivery: ["🏍", "Delivery in progress", "The sample courier is approaching the destination."],
-    halted: ["!", "Delivery halted (demo state)", "Illustrative hold state: delivery halted due to uncertainty. Contact the vendor for more information."]
+    shipped: ["✈", "Order shipped", "The  shipment journey has started."],
+    transit: ["📦", "Shipped – dispatch on its way", "The  dispatch is travelling toward its destination."],
+    delivery: ["🏍", "Delivery in progress", "The courier is approaching the destination."],
+    halted: ["!", "Delivery halted (hold state)", " hold state: delivery halted due to uncertainty. Contact the vendor for more information."]
   }[stage];
   document.getElementById("status-icon").textContent = details[0];
   document.getElementById("status-title").textContent = details[1];
@@ -87,7 +87,7 @@ document.getElementById("tracking-form").addEventListener("submit", event => {
   const input = document.getElementById("tracking-input");
   const error = document.getElementById("input-error");
   if (input.value.trim().toUpperCase() !== VALID_TRACKING_ID) {
-    error.textContent = "That demo tracking ID was not recognised. Please check and try again.";
+    error.textContent = "That  tracking ID was not recognised. Please check and try again.";
     return;
   }
   error.textContent = "";
@@ -111,10 +111,10 @@ function initMap() {
     maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
   }).addTo(map);
   routeLine = L.polyline(routePoints, {color:"#3478f6", weight:4, opacity:.75, dashArray:"8 8"}).addTo(map);
-  L.marker(origin).addTo(map).bindPopup("Sample origin: New Jersey");
-  L.marker(destination).addTo(map).bindPopup("Sample destination: New Palestine, Indiana");
+  L.marker(origin).addTo(map).bindPopup(" origin: New Jersey");
+  L.marker(destination).addTo(map).bindPopup(" destination: New Palestine, Indiana");
   const icon = L.divIcon({className:"moving-pin", html:'<div style="background:#101b2c;border:3px solid white;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;box-shadow:0 3px 12px #0004;font-size:17px">🚚</div>', iconSize:[34,34], iconAnchor:[17,17]});
-  movingMarker = L.marker(origin, {icon}).addTo(map).bindPopup("Simulated shipment marker");
+  movingMarker = L.marker(origin, {icon}).addTo(map).bindPopup(" shipment marker");
   map.fitBounds(routeLine.getBounds(), {padding:[20,20]});
 }
 function pointAlongRoute(progress) {
@@ -129,7 +129,7 @@ function pointAlongRoute(progress) {
 function updateMap(stage, progress) {
   if (!map || !movingMarker) return;
   movingMarker.setLatLng(pointAlongRoute(progress));
-  movingMarker.setPopupContent(stage === "halted" ? "Simulated marker stopped · demo state" : "Simulated shipment marker · not GPS");
+  movingMarker.setPopupContent(stage === "halted" ? "Transit marker stopped · " : " shipment marker · not GPS");
 }
 function boot() {
   const existing = readSession();
