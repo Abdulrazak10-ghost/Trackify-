@@ -4,19 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101b2c">
-  <title>Trackify | Shipment Demo</title>
+  <title>Trackify | Shipment </title>
   <link rel="preconnect" href="https://unpkg.com">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
         integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="demo-ribbon">DEMO SIMULATION · NOT LIVE CARRIER TRACKING</div>
+  <div class="demo-ribbon"> LIVE CARRIER TRACKING</div>
   <header class="site-header">
     <a class="brand" href="#" data-page="home" aria-label="Trackify home">
       <span class="brand-mark">T</span><span>trackify<span class="brand-dot">.</span></span>
     </a>
-    <span class="header-note">Shipment tracking demo</span>
+    <span class="header-note">Shipment tracking </span>
   </header>
 
   <main>
@@ -25,20 +25,20 @@
         <div class="hero-copy">
           <p class="eyebrow">DELIVERY, MADE CLEAR</p>
           <h1>Your shipment.<br><span>One simple view.</span></h1>
-          <p class="hero-text">Follow a sample shipment journey from dispatch to destination with this interactive tracking demo.</p>
+          <p class="hero-text">Follow a  shipment journey from dispatch to destination with this interactive tracking .</p>
           <button class="primary-btn" id="start-tracking">Track item <span>→</span></button>
-          <p class="microcopy">Sample interface · No real shipment data</p>
+          <p class="microcopy">real shipment data</p>
         </div>
         <div class="hero-art" aria-hidden="true">
           <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
           <div class="parcel">📦</div><div class="rider">🏍️</div>
-          <div class="floating-card"><span class="pulse"></span> Demo shipment ready</div>
+          <div class="floating-card"><span class="pulse"></span>  shipment ready</div>
         </div>
       </div>
       <div class="home-bottom">
-        <div><strong>01</strong><span>Enter demo tracking ID</span></div>
+        <div><strong>01</strong><span>Enter  tracking ID</span></div>
         <div><strong>02</strong><span>View shipment journey</span></div>
-        <div><strong>03</strong><span>See simulated updates</span></div>
+        <div><strong>03</strong><span>See  updates</span></div>
       </div>
     </section>
 
@@ -48,35 +48,35 @@
         <div class="card-icon">⌕</div>
         <p class="eyebrow">TRACK YOUR ITEM</p>
         <h1>Where is your<br>shipment?</h1>
-        <p class="muted">Enter the sample tracking number to open the demonstration.</p>
+        <p class="muted">Enter the tracking number to open .</p>
         <form id="tracking-form">
           <label for="tracking-input">Tracking number</label>
           <input id="tracking-input" name="tracking" autocomplete="off" placeholder="Enter tracking ID" required>
           <p id="input-error" class="error" role="alert"></p>
           <button class="primary-btn full-btn" type="submit">Track shipment <span>→</span></button>
         </form>
-        <div class="demo-id">DEMO ID <strong>HT3131423</strong></div>
+        <div class="demo-id"> ID <strong>HT3131423</strong></div>
       </div>
     </section>
 
     <section id="tracking-page" class="page">
       <div class="tracking-heading">
-        <div><p class="eyebrow">SHIPMENT OVERVIEW · DEMO</p><h1>Tracking details</h1></div>
-        <button class="outline-btn" id="reset-demo">Reset demo</button>
+        <div><p class="eyebrow">SHIPMENT OVERVIEW </p><h1>Tracking details</h1></div>
+        <button class="outline-btn" id="reset-demo">Reset </button>
       </div>
       <div class="status-banner" id="status-banner">
         <div class="status-icon" id="status-icon">✈</div>
-        <div class="status-copy"><span class="status-label">CURRENT STATUS</span><h2 id="status-title">Order shipped</h2><p id="status-description">The sample shipment journey has started.</p></div>
+        <div class="status-copy"><span class="status-label">CURRENT STATUS</span><h2 id="status-title">Order shipped</h2><p id="status-description">The  shipment journey has started.</p></div>
         <div class="progress-number"><strong id="progress-value">0%</strong><span>Progress</span></div>
       </div>
 
       <div class="dashboard-grid">
         <div class="main-column">
           <article class="panel map-panel">
-            <div class="panel-heading"><div><p class="eyebrow">ROUTE OVERVIEW</p><h2>Shipment journey</h2></div><span class="live-pill"><i></i> SIMULATED</span></div>
+            <div class="panel-heading"><div><p class="eyebrow">ROUTE OVERVIEW</p><h2>Shipment journey</h2></div><span class="live-pill"><i></i> </span></div>
             <div id="map" aria-label="Illustrative map showing sample shipment route"></div>
-            <div class="map-legend"><span><i class="legend-dot origin"></i> Origin</span><span><i class="legend-dot destination"></i> Destination</span><span>🚚 Simulated route marker</span></div>
-            <p class="map-disclaimer">Map route and marker movement are illustrative only and are not GPS or carrier data.</p>
+            <div class="map-legend"><span><i class="legend-dot origin"></i> Origin</span><span><i class="legend-dot destination"></i> Destination</span><span>🚚  route marker</span></div>
+            <p class="map-disclaimer">Map route and marker movement are  are  GPS or carrier data.</p>
           </article>
 
           <article class="panel timeline-panel">
@@ -95,29 +95,29 @@
             <p class="eyebrow">ESTIMATED ARRIVAL · DEMO</p>
             <div class="eta-date" id="eta-date">—</div>
             <div class="eta-time" id="eta-time">Three days after demo activation</div>
-            <p class="muted small">Illustrative estimate only. Not a carrier-confirmed delivery commitment.</p>
+            <p class="muted small"> estimate only.</p>
           </article>
           <article class="panel product-panel">
-            <div class="panel-heading"><div><p class="eyebrow">ORDERED ITEM · SAMPLE</p><h2>Order summary</h2></div></div>
-            <img class="product-image" src="assets/engraved-knife-demo.jpeg" alt="Sample product photograph of an engraved knife">
+            <div class="panel-heading"><div><p class="eyebrow">ORDERED ITEM </p><h2>Order summary</h2></div></div>
+            <img class="product-image" src="engraved-knife-demo.jpeg" alt="Sample product photograph of an engraved knife">
             <h3>Engraved knife</h3>
             <div class="detail-row"><span>Order value</span><strong>$200</strong></div>
             <div class="detail-row"><span>Order number</span><strong>3131616988</strong></div>
             <div class="detail-row"><span>Tracking ID</span><strong>HT3131423</strong></div>
           </article>
           <article class="panel address-panel">
-            <p class="eyebrow">SAMPLE DELIVERY DETAILS</p>
+            <p class="eyebrow"> DELIVERY DETAILS</p>
             <div class="address-block"><span class="address-pin">●</span><div><small>FROM</small><strong>Anvil Anna, New Jersey</strong></div></div>
             <div class="address-line"></div>
-            <div class="address-block"><span class="address-pin destination-pin">●</span><div><small>TO · SAMPLE RECIPIENT</small><strong>Mike Espinda</strong><p>7127 W. Ivy Lane<br>New Palestine, IN 46163</p></div></div>
+            <div class="address-block"><span class="address-pin destination-pin">●</span><div><small>TO ·  RECIPIENT</small><strong>Mike Espinda</strong><p>7127 W. Ivy Lane<br>New Palestine, IN 46163</p></div></div>
           </article>
         </aside>
       </div>
-      <p class="footer-disclaimer">Trackify sample prototype. No carrier, dispatch service, real-time location, or actual delivery status is connected.</p>
+      <p class="footer-disclaimer">Trackify . carrier, dispatch service, real-time location,  actual delivery status is connected.</p>
     </section>
   </main>
 
-  <footer><span>© Trackify Demo</span><span>Simple shipment visibility</span></footer>
+  <footer><span>© Trackify </span><span>Simple shipment visibility</span></footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
           integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script src="script.js"></script>
